@@ -1,0 +1,20 @@
+Revenue Observatory — extraction record
+Assignment ID: 6fac3687f4513758f2ce5539
+
+The values below were transcribed from the interactive chart by the user and recorded in the report.
+
+D01: 28742
+D02: 19734
+D03: 27267
+D04: 36998
+D05: 55756
+D06: 72155
+D07: 37877
+D08: 67179
+D09: 22097
+D10: 92929
+D11: 60914
+D12: 91286
+
+Reproducibility note:
+The source chart is interactive. Each point's exact displayed revenue must be read from the chart's hover/tooltip. The values above are the user's manually supplied readings; this file does not claim an independent automated extraction or verification.
